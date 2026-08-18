@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T13:03:00Z",
+  "_captured_run_id": "r_e381219127d34a14a2c18ce6cd76de32",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA payroll",
+    "NOTE: Wrote payroll (15 rows, 6 columns).",
+    "NOTE: DATA payroll_1",
+    "NOTE: DATA payroll_4"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,40 @@
+                                    Reading in Data from DATALINES - Space Delimiter
+
+  Obs  Course_name  Course_number  days  Credits
+    1  DSCI         200                        3
+    2  DSCI         307            TT          3
+    3  MATH         371            MW          .
+    4  MATH         372            MW          3
+
+                                     Reading in Data from DATALINES - Column Input
+
+  Obs  Course_name  Course_number  Days  Credits
+    1  DSCI         200                        3
+    2  DSCI         307            TT          3
+    3  MATH         371            MW          .
+    4  MATH         372            MW          3
+
+                                        Reading in Data using Pointers/Informats
+
+  Obs    Course  Days   BeginDate     EndDate
+    1  DSCI 200        08/26/2019  10/29/2019
+    2  DSCI 307  TT    08/26/2019  12/12/2019
+    3  MATH 371  MW    08/26/2019  12/11/2019
+    4  Math 372  MW    08/26/2019           .
+
+                                            Reading in Data using Modifiers
+
+  Obs    Course  Days   BeginDate     EndDate
+    1  DSCI 200  .     08/26/2019  10/29/2019
+    2  DSCI 307  TT    08/26/2019  12/12/2019
+    3  MATH 371  MW    08/26/2019  12/11/2019
+    4  Math 372  MW    08/26/2019           .
+
+                                            Reading in Data using Modifiers
+
+  Obs    Course  Days   BeginDate     EndDate
+    1  DSCI 200  .     08/26/2019  10/29/2019
+    2  DSCI 307  TT    08/26/2019  12/12/2019
+    3  MATH 371  MW    08/26/2019  12/11/2019
+    4  Math 372  MW    08/26/2019           .
+

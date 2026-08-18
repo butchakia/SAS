@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_project1_datalines",
+  "source_file": "project1.sas",
+  "source_blob_sha": "022953dcd20688d000cc9213aec1cce738517113",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "Problems 1-2 of project1.sas (DATALINES read variants: space-delimited, column input, pointer/informat, and modifier styles) plus the PROC PRINT calls that follow each. Dropped Problem 3 (external CSV/XLSX import) since those source files aren't included in the repo under the referenced names. Removed the redundant 'INFILE DATALINES;' lines that precede each bare 'DATALINES;' block -- Jenner's parser rejects INFILE's DATALINES argument (filed as a regression test upstream), and since DATALINES alone is semantically equivalent here (no INFILE options like DSD/MISSOVER are used), dropping it changes nothing about what the step reads. Also fixed one missing semicolon after a TITLE string (line 34 of the original) that was a pre-existing typo unrelated to Jenner. All INPUT layouts, informats, and data values are exactly as written."
+}

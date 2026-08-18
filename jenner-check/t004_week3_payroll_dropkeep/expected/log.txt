@@ -1,0 +1,70 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA payroll
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote payroll (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA payroll_1
+
+
+NOTE: Read 15 rows from payroll.
+NOTE: Wrote payroll_1 (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=payroll_1
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: DATA payroll_2
+
+
+NOTE: Read 15 rows from payroll.
+NOTE: Wrote payroll_2 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=payroll_2
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: DATA payroll_3
+
+
+NOTE: Read 15 rows from payroll.
+NOTE: Wrote payroll_3 (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA payroll_3
+
+
+NOTE: Read 15 rows from payroll.
+NOTE: Wrote payroll_3 (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=payroll_3
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: DATA payroll_4
+
+
+NOTE: Read 15 rows from payroll.
+NOTE: Wrote payroll_4 (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA payroll_4
+
+
+NOTE: Read 15 rows from payroll.
+NOTE: Wrote payroll_4 (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=payroll_4
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

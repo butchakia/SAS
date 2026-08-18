@@ -1,0 +1,9 @@
+{
+  "bundle": "t007_project6_macro_average",
+  "source_file": "Project6.sas",
+  "source_blob_sha": "088c47512299c27db977375b504fdfa3ae91f79b",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "Problem 1 of Project6.sas: reads the class roster, subsets by a %LET macro variable, then defines and calls a parameterized %macro average(category, question, outdataset=) three times with different BY/VAR combinations via PROC MEANS. INFILE paths pointing at the author's SAS Studio home directory were replaced with 'INFILE DATALINES DSD;' plus the repo's own school 1 final.csv content (22 data rows, header stripped) shipped inline, since the shipped run_jenner.sh runner only submits script.sas+autoexec.sas and cannot upload sibling input files. Added one PROC PRINT at the end to surface the Part 5 macro call's output (the original script called the macro but never printed that particular result). All macro logic, INPUT layout, and PROC MEANS options are exactly as written.",
+  "extra_source_file": "school 1 final.csv",
+  "extra_source_blob_sha": "adac6030b90004f62d935db08c0de0f53a56ebb9"
+}

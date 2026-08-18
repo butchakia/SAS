@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_week3_payroll_dropkeep",
+  "source_file": "Week3.sas",
+  "source_blob_sha": "c7b0fa8849561be17c0030ec48d07c8e78446528",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "DROP/KEEP variable-selection walkthrough (both DATA-statement and dataset-option styles) from Week3.sas. LIBNAME Week3 + 'SET Week3.payroll' was replaced with a locally-built 'payroll' dataset (15 synthetic rows: IdNumber, Salary, Gender, DateBirth, DateHired, JobCode) matching the column names the script already references, since the original payroll.sas7bdat is a binary SAS dataset not included as readable source. All DROP/KEEP logic, PROC PRINT calls, options, and titles are exactly as written."
+}
