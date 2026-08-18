@@ -1,0 +1,44 @@
+                                   Selecting Columns(Variables) Using DROP statement
+
+  Obs  Gender  DateBirth  DateHired  JobCode
+    1  M         15AUG90    07OCT00  6
+    2  F         21AUG87    04MAR00  9
+    3  M         03MAR74    21DEC00  7
+    4  F         15JUL93    20DEC01  0
+    5  M         01OCT65    02FEB00  6
+
+... 10 more observations (showing 5 of 15)
+
+                                   Selecting Columns(Variables) Using Keep Statement
+
+  Obs  Gender  Salary  DateHired
+    1  M        64647    -642547
+    2  F        47101    -642764
+    3  M        64267    -642472
+    4  F        37744    -642108
+    5  M        77603    -642794
+
+... 10 more observations (showing 5 of 15)
+
+                                Selecting Columns(Variables) Using Keep Data Set Options
+
+  Obs  IdNumber  Salary
+    1      1000   64647
+    2      1001   47101
+    3      1002   64267
+    4      1003   37744
+    5      1004   77603
+
+... 10 more observations (showing 5 of 15)
+
+                                Selecting Columns(Variables) Using DROP Data Set Options
+
+  Obs  Gender  DateBirth  DateHired  JobCode
+    1  M           11184    -642547  6
+    2  F           10094    -642764  9
+    3  M            5175    -642472  7
+    4  F           12249    -642108  0
+    5  M            2100    -642794  6
+
+... 10 more observations (showing 5 of 15)
+

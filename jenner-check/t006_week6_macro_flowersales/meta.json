@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_week6_macro_flowersales",
+  "source_file": "Week6.sas",
+  "source_blob_sha": "c9e84da9f7b97c391d29f351d1d9ee39757bca89",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "Macro-variable substitution walkthrough from Week6.sas (%LET flowertype, subsetting with a macro variable in an IF, and %LET SumVar concatenated into a variable name for PROC MEANS). INFILE '/folders/myfolders/Week6/TropicalFlowers.dat' was replaced with the actual TropicalFlowers.dat content shipped inline as DATALINES (it already lives in the repo root); all INPUT statements, macro logic, and PROC MEANS/PRINT calls are exactly as written."
+}

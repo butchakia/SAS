@@ -1,0 +1,51 @@
+                                                      School Data
+
+  Obs  ClassID  ChildID  Gender  ClassAge  Language  f1  f2  f3  f4
+    1   161441  1990570  Male              English    7   7   6   6
+    2   161441  2646450  Male    Pre-K 4   English    6   6   7   6
+    3   161441  2637065  Male    Pre-K 4   English    8   6   6   6
+    4   137460  2824695  Female  Pre-K 4   Spanish    7   8   7   7
+    5   136490  2688561  Female  Pre-K 4   English    8   8   8   8
+    6   161441  2637147  Male    Pre-K 4   English    7   6   6   6
+    7   136490  1660020  Male    Pre-K 4   English    7   7   4   5
+    8   161441  1990586  Male    Pre-K 4   English    8   8   7   7
+    9   136490  1975682  Female  Pre-K 3   English    6   6   4   5
+   10   161441  2869181  Female  Pre-K 3   English    6   6   4   5
+   11   136490  2113487  Male    Pre-K 3   English    5   5   5   5
+   12   136490  2924871  Male    Pre-K 3   English    4   4   3   3
+   13   136490  2140105  Female  Pre-K 3   English    6   5   6   5
+   14   161441  2646435  Female  Pre-K 3   English    7   6   5   6
+   15   161441  2091060  Male    Pre-K 3   English    8   6   6   6
+   16   161441  2869170  Female  Pre-K 3   English    4   4   4   3
+   17   161441  2637083  Male    Pre-K 3   Spanish    4   5   4   4
+   18   161441  2637161  Male    Pre-K 3   English    4   2   3   3
+   19   161441  2637152  Male    Pre-K 3   English    4   3   5   3
+   20   161441  2646369  Male    Pre-K 3   English    5   4   5   4
+   21   136490  2688633  Female  Pre-K 3   English    5   5   3   3
+   22   136490  2823811  Female  Pre-K 3   English    5   4   4   3
+
+                                                      School Info
+
+  Obs  ClassID  ChildID  Gender  ClassAge  Language  f1  f2  f3  f4
+    1   161441  2646450  Male    Pre-K 4   English    6   6   7   6
+    2   161441  2637065  Male    Pre-K 4   English    8   6   6   6
+    3   137460  2824695  Female  Pre-K 4   Spanish    7   8   7   7
+    4   136490  2688561  Female  Pre-K 4   English    8   8   8   8
+    5   161441  2637147  Male    Pre-K 4   English    7   6   6   6
+    6   136490  1660020  Male    Pre-K 4   English    7   7   4   5
+    7   161441  1990586  Male    Pre-K 4   English    8   8   7   7
+
+                                               Average of f1 by ClassAge
+
+  Obs  ClassAge  _TYPE_  _FREQ_            f1
+    1                 0       1             7
+    2  Pre-K 3        0      14  5.2142857143
+    3  Pre-K 4        0       7  7.2857142857
+
+                                               Average of f3 by ClassAge
+
+  Obs  ClassAge  _TYPE_  _FREQ_            f3
+    1                 0       1             6
+    2  Pre-K 3        0      14  4.3571428571
+    3  Pre-K 4        0       7  6.4285714286
+

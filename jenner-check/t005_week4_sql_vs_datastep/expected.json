@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T13:05:00Z",
+  "_captured_run_id": "r_d422524d149c4eb8bfd972339db33a16",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA countries",
+    "NOTE: Wrote countries (20 rows, 3 columns).",
+    "NOTE: PROC SQL",
+    "NOTE: PROC SORT data=SumPop",
+    "NOTE: PROC PRINT completed: 6 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

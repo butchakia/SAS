@@ -1,0 +1,22 @@
+                                   Population of Large Countries Grouped by Continent
+
+Continent             TotPop
+-------------  -------------
+Oceania           31,100,000
+South America    262,000,000
+Africa           409,000,000
+Europe           422,000,000
+North America    501,000,000
+Asia           3,392,000,000
+                                          Large Countries Grouped by Continent
+
+
+    Continent         TotPop
+-------------  -------------
+Oceania           31,100,000
+South America    262,000,000
+Africa           409,000,000
+Europe           422,000,000
+North America    501,000,000
+Asia           3,392,000,000
+

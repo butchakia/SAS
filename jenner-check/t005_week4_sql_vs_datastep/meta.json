@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_week4_sql_vs_datastep",
+  "source_file": "Week4.sas",
+  "source_blob_sha": "1cd5d195247c96658bb1c642918a9f77001fd0cc",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "The 'Comparing PROC SQL with the SAS DATA Step' section from Week4.sas -- same aggregation (population by continent, filtered and sorted) expressed once in PROC SQL and once via PROC SUMMARY/SORT/PRINT. LIBNAME Week4 + 'Week4.countries' was replaced with a small inline 'countries' DATALINES table (20 real countries, public population/continent figures) matching the Name/Continent/Population columns the script references, since the original countries.sas7bdat is a binary dataset not included as readable source."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_week2_means_freq",
+  "source_file": "Week2.sas",
+  "source_blob_sha": "77345484e1bd7a44d8e02ec592dfb2c09d8eb067",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "PROC MEANS + PROC FREQ walkthrough from Week2.sas (the 'weight' dataset section). The INPUT statement (fixed-column @1 ptid $10 / @12 clinic $1 / @30 sex $1 / @58 height 4.1 / @85 weight 5.1) is unmodified; INFILE '/folders/myfolders/Week2/patient.dat' was replaced with inline DATALINES of 18 synthetic rows generated to match the exact column layout, since the original external fixed-width file isn't in the repo in text form and its content reads as clinical teaching data we chose not to reproduce verbatim. All PROC MEANS/FREQ logic, options, and titles are exactly as written."
+}

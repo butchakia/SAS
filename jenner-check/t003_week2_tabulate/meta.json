@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_week2_tabulate",
+  "source_file": "Week2.sas",
+  "source_blob_sha": "77345484e1bd7a44d8e02ec592dfb2c09d8eb067",
+  "source_commit": "30db5a362cbbcb6006e303a4d5a3c7d6a1bd8a56",
+  "notes": "PROC TABULATE walkthrough from Week2.sas (the 'boats' section). INPUT statement is unmodified; INFILE '/folders/myfolders/Week2/Boats.dat' was replaced with the actual Boats.dat content (10 rows) shipped inline as DATALINES, since that file already lives in the repo root alongside the script -- no fabricated data needed here."
+}

@@ -1,0 +1,35 @@
+                                                    Sales of Flower
+
+  Obs  CustomerID           SaleDate    Variety  SaleQuantity  SaleAmount
+    1  240W         February 7, 2012  Ginger              120        $960
+    2  240W        February 10, 2012  Protea              180      $1,710
+    3  356W        February 10, 2012  Heliconia            60        $720
+    4  356W        February 15, 2012  Anthurium           300      $1,050
+    5  188R        February 16, 2012  Ginger               24        $192
+    6  188R        February 18, 2012  Anthurium            24         $96
+    7  240W        February 21, 2012  Heliconia            48        $600
+    8  240W        February 27, 2012  Protea               48        $456
+    9  356W        February 29, 2012  Ginger              240      $1,980
+
+                                                    Sales of Ginger
+
+  Obs  CustomerID           SaleDate  Variety  SaleQuantity  SaleAmount
+    1  240W         February 7, 2012  Ginger            120        $960
+    2  188R        February 16, 2012  Ginger             24        $192
+    3  356W        February 29, 2012  Ginger            240      $1,980
+
+                                          Summary of Sales Quantity by Variety
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : SaleQuantity
+
+                                                 N
+                                  Variety      Obs      Sum      Minimum      Maximum
+                                  ---------------------------------------------------
+                                  Anthurium      2      324           24          300
+                                  Ginger         3      384           24          240
+                                  Heliconia      2      108           48           60
+                                  Protea         2      228           48          180
+                                  ---------------------------------------------------
+

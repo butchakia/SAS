@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA boats
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote boats (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=boats
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: PROC TABULATE
+NOTE: PROC TABULATE
+NOTE: PROC TABULATE
